@@ -1,8 +1,8 @@
 # Menu
 
-1. [How can I help?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#how-can-i-help)
-2. [Where is ApplicationKeys?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#where-is-applicationkeys)
-3. [PoGo Common Errors](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#pogo-common-errors)
+1. [How can I help?](https://github.com/mtaheij/PoGo-UWP/wiki/Dev#how-can-i-help)
+2. [Where is ApplicationKeys?](https://github.com/mtaheij/PoGo-UWP/wiki/Dev#where-is-applicationkeys)
+3. [PoGo Common Errors](https://github.com/mtaheij/PoGo-UWP/wiki/Dev#pogo-common-errors)
 
 # How can I help?
 

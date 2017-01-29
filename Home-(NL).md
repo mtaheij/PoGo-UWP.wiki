@@ -3,9 +3,7 @@ PoGo-UWP is een UWP (Universal Windows Platform) client voor Niantic's Pokemon G
 Omdat dit een client is kan je in dezelfde wereld spelen als je vrienden die spelen op een Android of IOS.
 
 # Waarom Pogo-UWP?
-* Omdat nieuwe dingen leren altijd leuk is.
-* Omdat het te doen is.
-* Omdat Microsoft mijn solicitatie afwees met de reden dat ik niet genoeg "passie" toonde, en dit bewijst dat ze verkeerd zaten :).
+* Omdat er geen officiële client voor Windows is.
 
 #Nog te doen
 Ga naar de 'milestones' om te zien waar we mee bezig zijn!
@@ -39,8 +37,8 @@ Video instructie(met dank aan tofylion) https://www.youtube.com/watch?v=9SjUPlOY
 # Steun mijn werk
 Het doel van dit project is om te leren en te experimenteren, maar als je mijn werk wilt steunen, kies dan a.u.b een van de volgende opties:
 
-* Download mijn gratis app One Auth
-* Doneer via PayPal: [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CZB2MWEN2JZAN)
+* Download een van mijn gratis apps: TODO
+* Doneer via PayPal: TODO
 
 
 # Instrucies (expert):
@@ -48,7 +46,7 @@ Ga naar de Dev Wiki
 
 # FAQ:
 > Zal dit werken op een Windows Phone 8.1?
-Nee, maar als iemand mijn app wilt overzetten naar Windows Phone 8.1 mag hij dat gerust doen!
+Nee, maar als iemand de app wil overzetten naar Windows Phone 8.1 mag hij dat gerust doen!
 
 > Ondersteunt de app AR & 3D?
 Nee, op dit moment niet. Ik ben een solo ontwikkelaar, ik ben Niantic niet.
@@ -67,4 +65,4 @@ Als je de app al had geinstalleerd, is opnieuw opstarten nodig.(door f1516904)
 De code is niet ondersteund, goedgekeurd en gesponsord door Niantic, The Pokemon Company, Nintendo of door enkele sub-divisies van PokemonGo. Dit is een onafhankelijke en onofficiele API voor leerzame doeleinden. Gebruik op eigen risico!
 
 # Eer:
-Deze client is gebaseerd op de Pokemon-Go-Rocket-API, gebruikt Assets van Pokemon-Go-App-Assets-and-Images.
+Deze client is gebaseerd op de PoGo-UWP versie van ST-Apps, de Pokemon-Go-Rocket-API en gebruikt Assets van Pokemon-Go-App-Assets-and-Images.
