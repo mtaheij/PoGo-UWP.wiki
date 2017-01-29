@@ -1,0 +1,19 @@
+# Welcome to the PoGo Wiki!
+Check the best resource based on your language.
+
+**Home Page.**
+
+* [Information about the project (EN)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN))
+* [Information about the project (DE)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(DE))
+* [Information about the project (IT)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(IT))
+* [Information about the project (FR)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(FR))
+* [Information about the project (TR)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(TR))
+* [Information about the project (RU)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(RU))
+* [Information about the project (NL)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(NL))
+* [Information about the project (ES)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(ES))
+
+_(We no longer accept wiki for the HOME)_
+
+**Others wiki page.**
+
+* [Information for DEV (EN)](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev-(EN))
