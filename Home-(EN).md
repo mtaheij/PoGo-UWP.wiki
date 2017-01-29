@@ -52,7 +52,7 @@ The goal of this project is to learn and experiment, but if you want to support 
 * Donate using PayPal: TODO
 
 # Instructions (expert)
-Check [Dev Wiki](https://github.com/mtaheij/PoGo-UWP/wiki/Dev)
+Check [Dev Wiki](https://github.com/mtaheij/PoGo-UWP/wiki/Dev-(EN))
 
 # FAQ
 **Will this work on Windows Phone 8.1?**
