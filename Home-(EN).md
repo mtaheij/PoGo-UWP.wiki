@@ -30,26 +30,37 @@ If you want to provide feedback and/or report a bug, please use [Github Issues](
 **Every kind of help is appreciated, feel free to submit a pull request if you feel that you can improve my code or add new features!**
 
 # Instructions (beginner)
-**[Video Instructions](https://www.youtube.com/watch?v=9SjUPlOYd_0&feature=youtu.be)** (thanks to [tofylion](https://github.com/tofylion))
-
 * Create a [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account
-* **Login on the Android/iOS app to choose your starter** (you can use [Bluestacks](http://www.bluestacks.com))
-* Logout from the official app
+* On your phone, change the storage settings from SD card to phone storage (**thanks to [nr23730](https://github.com/nr23730)**)
+* Enable sideloading on your device (go to settings -> updates and security -> for developers -> Tick the 'sideload apps' radio button)
+* Download the latest release from [releases](https://github.com/mtaheij/PoGo-UWP/releases), using Edge on your phone and make sure you get the arm.appxbundle
+* When downloading is complete, start it from the download tab. It will ask if you want to install the app
+* Wait a few minutes and it will be in the installed app list
+* Launch the app on your device
+* Enter a valid Pokehash key, obtain one from [this](https://talk.pogodev.org/d/51-api-hashing-service-by-pokefarmer) website
+* Login
+* Have fun!
+
+** If this doesn't work, try the method below.
+
+# Instructions (alternative)
+* Create a [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account
 * Change your storage settings from SD card to phone storage (**thanks to [nr23730](https://github.com/nr23730)**)
 * Enable [Device Portal](https://msdn.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-mobile)
-* Navigate to APPS page on Device Portal
-* Choose *PokemonGo-UWP_version.appx* under "Install App"
-* Click on "Add Dependency" twice and add the files that are inside Dependencies folder
+* Download the *_arm.appxbundle file from [releases](https://github.com/mtaheij/PoGo-UWP/releases) to your computer
+* Navigate to the APPS page on Device Portal
+* Choose *PokemonGo-UWP_version_x.x.x.x_arm.appxbundle* under "Install App"
 * Click on "Go" under "Deploy" and wait until "Done!" is shown
 * Launch the app on your device
+* Enter a valid Pokehash key, obtain one from [this](https://talk.pogodev.org/d/51-api-hashing-service-by-pokefarmer) website
 * Login
-* Have fun
+* Have fun!
 
 # Support my work
 The goal of this project is to learn and experiment, but if you want to support my work please do one of the following:
 
+* Donate using [PayPal](https://www.paypal.me/TaheijICT)
 * Download one of my other apps: TODO
-* Donate using PayPal: TODO
 
 # Instructions (expert)
 Check [Dev Wiki](https://github.com/mtaheij/PoGo-UWP/wiki/Dev-(EN))
@@ -75,5 +86,5 @@ If you already had the app installed, probably a reboot is required (reported by
 This code is in no way affiliated with, authorized, maintained, sponsored or endorsed by Niantic, The Pokémon Company, Nintendo or any of its affiliates or subsidiaries. This is an independent and unofficial API for educational use ONLY. Use at your own risk.
 
 # Credits
-This client is based on [PoGo-UWP](https://github.com/ST-Apps/PoGo-UWP), [Pokemon-Go-Rocket-API](https://github.com/DetectiveSquirrel/Pokemon-Go-Rocket-API), using assets from [Pokemon-GO-App-Assets-and-Images](https://github.com/Superviral/Pokemon-GO-App-Assets-and-Images).
-
+This client is based on [PoGo-UWP by ST-Apps](https://github.com/ST-Apps/PoGo-UWP), [Pokemon-Go-Rocket-API](https://github.com/DetectiveSquirrel/Pokemon-Go-Rocket-API), using assets from [Pokemon-GO-App-Assets-and-Images](https://github.com/Superviral/Pokemon-GO-App-Assets-and-Images).
+thanks to the [POGODEV](https://talk.pogodev.org/) team for keeping the (paid) API

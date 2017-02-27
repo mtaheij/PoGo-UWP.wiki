@@ -15,31 +15,38 @@ Als je feedback en/of een fout wilt rapporteren, gebruik dan de 'Github Issues' 
 Elke vorm van hulp is gewaardeerd, voel je vrij om een pull request te maken als je denkt dat je mijn code kunt verbeteren of nieuwe dingen kunt toevoegen.
 
 
-
-# Instructies(beginner):
-Video instructie(met dank aan tofylion) https://www.youtube.com/watch?v=9SjUPlOYd_0&feature=youtu.be
-
-* Creëer een Pokemon Trainer Club account.
-* Login met een Android/IOS apparaat en kies je starter(Je kan ook bluestacks gebruiken).
-* Log uit op de officiële app.
-* Verander de opslag instelling van SD kaart naar Telefoon opslag(Met dank aan nr23730).
-* Activeer 'Device Portal'.
-* Navigeer naar de APPS pagina in Device Portal.
-* Selecteer PokemonGo-UWP_version.appx onder 'Install App'.
-* Klik op: "Add Dependency" twee keer en voeg de bestanden toe die in de Dependecies map zitten.
-* Klik op 'Go' onder 'Deploy' en wacht tot de installatie klaar is.
-* Lanceer de app op je apparaat.
-* Login
+# Instructies (beginner)
+* Creëer een [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account.
+* Wijzig de opslag instellingen van SD card naar telefoon opslag (**thanks to [nr23730](https://github.com/nr23730)**)
+* Zet het sideloaden van apps op je telefoon aan (ga naar instellingen -> bijwerken en beveiligen -> voor ontwikkelaars -> Kies de 'Apps sideloaden' radio button)
+* Download de nieuwste release van [releases](https://github.com/mtaheij/PoGo-UWP/releases), gebruik Edge op je telefoon en kies voor het ..._arm.appxbundle bestand
+* Als het downloaden klaar is, start het van de download tab. Er zal een bevestigingsvraag komen of je wilt installeren
+* Wacht een paar minuten en de app zal in de lijst met geïnstalleerde apps verschijnen
+* Start de app op je telefoon
+* Voer een geldige Pokehash key in, verkrijgbaar op [deze](https://talk.pogodev.org/d/51-api-hashing-service-by-pokefarmer) website
+* Log in
 * Veel plezier!
 
+** Als dit niet werkt, probeer dan de methode hieronder.
 
+# Instructies(beginner):
+* Creëer een [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account.
+* Change your storage settings from SD card to phone storage (**thanks to [nr23730](https://github.com/nr23730)**)
+* Zet het [Device Portal](https://msdn.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-mobile) aan
+* Download het *_arm.appxbundle bestand van [releases](https://github.com/mtaheij/PoGo-UWP/releases) naar je computer
+* Navigeer naar de APPS pagina in het Device Portal
+* Kies het *PokemonGo-UWP_version_x.x.x.x_arm.appxbundle* bestand onder "Install App"
+* Klik op "Go" onder "Deploy" en wacht totdat "Done!" wordt getoond
+* Start de app op je telefoon
+* Voer een geldige Pokehash key in, verkrijgbaar op [deze](https://talk.pogodev.org/d/51-api-hashing-service-by-pokefarmer) website
+* Log in
+* Veel plezier!
 
 # Steun mijn werk
 Het doel van dit project is om te leren en te experimenteren, maar als je mijn werk wilt steunen, kies dan a.u.b een van de volgende opties:
 
+* Doneer via [PayPal](https://www.paypal.me/TaheijICT)
 * Download een van mijn gratis apps: TODO
-* Doneer via PayPal: TODO
-
 
 # Instrucies (expert):
 Ga naar de Dev Wiki
@@ -65,4 +72,5 @@ Als je de app al had geinstalleerd, is opnieuw opstarten nodig.(door f1516904)
 De code is niet ondersteund, goedgekeurd en gesponsord door Niantic, The Pokemon Company, Nintendo of door enkele sub-divisies van PokemonGo. Dit is een onafhankelijke en onofficiele API voor leerzame doeleinden. Gebruik op eigen risico!
 
 # Eer:
-Deze client is gebaseerd op de PoGo-UWP versie van ST-Apps, de Pokemon-Go-Rocket-API en gebruikt Assets van Pokemon-Go-App-Assets-and-Images.
+Deze client is gebaseerd op de [PoGo-UWP app van ST-Apps](https://github.com/ST-Apps/PoGo-UWP), de [Pokemon-Go-Rocket-API](https://github.com/DetectiveSquirrel/Pokemon-Go-Rocket-API), en gebruikt Assets van [Pokemon-GO-App-Assets-and-Images](https://github.com/Superviral/Pokemon-GO-App-Assets-and-Images).
+Met dank aan het [POGODEV](https://talk.pogodev.org/) team voor het onderhouden van een (weliswaar betaalde) API
