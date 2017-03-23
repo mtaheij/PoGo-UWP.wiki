@@ -16,6 +16,7 @@ Elke vorm van hulp is gewaardeerd, voel je vrij om een pull request te maken als
 
 
 # Instructies (beginner)
+* Minimum benodigde Windows build versie is 14393 (Anniversary Update)
 * Creëer een [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account.
 * Wijzig de opslag instellingen van SD card naar telefoon opslag (**thanks to [nr23730](https://github.com/nr23730)**)
 * Zet het sideloaden van apps op je telefoon aan (ga naar instellingen -> bijwerken en beveiligen -> voor ontwikkelaars -> Kies de 'Apps sideloaden' radio button)
@@ -52,6 +53,9 @@ Het doel van dit project is om te leren en te experimenteren, maar als je mijn w
 Ga naar de Dev Wiki
 
 # FAQ:
+> Wat is de versie van Windows die ik nodig heb?
+PoGo-UWP werkt op alle Windows 10 apparaten, de minimale build versie van Windows moet 14393 (Anniversary Update) zijn.
+
 > Zal dit werken op een Windows Phone 8.1?
 Nee, maar als iemand de app wil overzetten naar Windows Phone 8.1 mag hij dat gerust doen!
 

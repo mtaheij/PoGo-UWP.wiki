@@ -30,6 +30,7 @@ If you want to provide feedback and/or report a bug, please use [Github Issues](
 **Every kind of help is appreciated, feel free to submit a pull request if you feel that you can improve my code or add new features!**
 
 # Instructions (beginner)
+* Minimum required Windows build version is 14393 (Anniversary Update)
 * Create a [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account
 * On your phone, change the storage settings from SD card to phone storage (**thanks to [nr23730](https://github.com/nr23730)**)
 * Enable sideloading on your device (go to settings -> updates and security -> for developers -> Tick the 'sideload apps' radio button)
@@ -66,11 +67,15 @@ The goal of this project is to learn and experiment, but if you want to support 
 Check [Dev Wiki](https://github.com/mtaheij/PoGo-UWP/wiki/Dev-(EN))
 
 # FAQ
+**What is the minimum required Windows version?**
+PoGo-UWP will run on all devices running Windows 10. 
+Build 14393 (Anniversary Update) is required.
+
 **Will this work on Windows Phone 8.1?**
 No. But everyone's free to port my code to WP8.1 if he wishes.
 
 **Does the game support AR & 3D?**
-No, for both of them. I'm just a single dev, I'm not Niantic.
+Not yet, but I'm investigating the possibility to implement this. It will need a lot of changes to the code base however.
 
 **Can I play with the same account that I'm using on my Android/iOS device?**
 Yes.
